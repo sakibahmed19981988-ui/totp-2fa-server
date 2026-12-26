@@ -79,6 +79,14 @@ app.get('/', (req, res) => {
       color: #38bdf8;
       margin: 4px 0 8px;
     }
+    .footer {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid #334155;
+      text-align: center;
+      font-size: 12px;
+      color: #94a3b8;
+    }
     .meta { font-size: 12px; color: #94a3b8; }
     .error { margin-top: 12px; color: #fb7185; font-size: 13px; min-height: 18px; }
   </style>

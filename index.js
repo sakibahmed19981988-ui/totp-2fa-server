@@ -101,6 +101,8 @@ app.get('/', (req, res) => {
       <div class="code" id="code">------</div>
       <div class="meta" id="timer">পরবর্তী রিফ্রেশ: --s</div>
     </div>
+    <div class="footer">ডিজাইন: নাইম হোসেন সাজ্জাদ</div>
+  </div>
   </div>
 
   <script>

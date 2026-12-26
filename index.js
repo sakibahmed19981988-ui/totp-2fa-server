@@ -197,5 +197,5 @@ app.get('/code/:secret', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(Running on ${PORT});
+  console.log(`Running on ${PORT}`);
 });

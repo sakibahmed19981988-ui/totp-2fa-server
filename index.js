@@ -9,4 +9,4 @@ app.get('/code/:secret', (req, res) => {
   res.json({ secret, code: token });
 });
 
-app.listen(PORT, () => console.log(Running on ${PORT}));
+app.listen(PORT, () => console.log(`Running on ${PORT}`));
